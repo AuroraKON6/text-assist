@@ -1,0 +1,80 @@
+# Provider registry (round 12): two-layer design.
+# ProviderRegistry holds vendor/model Profiles; TaskRoutes (runtime/model_routes.json)
+# maps each task to a Profile. DeepSeek official is the default; Bailian stays
+# enabled/available for admin switch (NOT blocked). Only env-var NAMES stored.
+profiles:
+  deepseek_v4_flash_audit:
+    id: deepseek_v4_flash_audit
+    displayName: DeepSeek V4 Flash（官方·审稿）
+    vendor: deepseek
+    protocol: openai
+    baseUrlEnv: DEEPSEEK_BASE_URL
+    apiKeyEnv: DEEPSEEK_API_KEY
+    modelEnv: DEEPSEEK_MODEL
+    modelAdapter: deepseek_v4_flash
+    thinkingParameterStyle: deepseek
+    jsonMode: auto
+    timeoutSeconds: 90
+    contextWindowTokens: 1000000
+    enabled: true
+
+  deepseek_v4_flash_fast:
+    id: deepseek_v4_flash_fast
+    displayName: DeepSeek V4 Flash（官方·快速编辑）
+    vendor: deepseek
+    protocol: openai
+    baseUrlEnv: DEEPSEEK_BASE_URL
+    apiKeyEnv: DEEPSEEK_API_KEY
+    modelEnv: DEEPSEEK_MODEL
+    modelAdapter: deepseek_v4_flash
+    thinkingParameterStyle: deepseek
+    jsonMode: auto
+    timeoutSeconds: 60
+    contextWindowTokens: 1000000
+    enabled: true
+
+  deepseek_v4_flash_repair:
+    id: deepseek_v4_flash_repair
+    displayName: DeepSeek V4 Flash（官方·JSON修复）
+    vendor: deepseek
+    protocol: openai
+    baseUrlEnv: DEEPSEEK_BASE_URL
+    apiKeyEnv: DEEPSEEK_API_KEY
+    modelEnv: DEEPSEEK_MODEL
+    modelAdapter: deepseek_v4_flash
+    thinkingParameterStyle: deepseek
+    jsonMode: off
+    timeoutSeconds: 30
+    contextWindowTokens: 1000000
+    enabled: true
+
+  bailian_text:
+    id: bailian_text
+    displayName: 阿里云百炼（备用·按量）
+    vendor: aliyun_model_studio
+    protocol: openai
+    baseUrlEnv: BAILIAN_BASE_URL
+    apiKeyEnv: BAILIAN_API_KEY
+    modelEnv: BAILIAN_MODEL
+    modelAdapter: aliyun
+    thinkingParameterStyle: aliyun
+    jsonMode: auto
+    timeoutSeconds: 60
+    # 必须按百炼实际部署模型填写，不能沿用 DeepSeek 的 1M
+    contextWindowTokens: 0
+    enabled: true
+
+  bailian_fast:
+    id: bailian_fast
+    displayName: 阿里云百炼（备用·快速）
+    vendor: aliyun_model_studio
+    protocol: openai
+    baseUrlEnv: BAILIAN_BASE_URL
+    apiKeyEnv: BAILIAN_API_KEY
+    modelEnv: BAILIAN_MODEL
+    modelAdapter: aliyun
+    thinkingParameterStyle: aliyun
+    jsonMode: auto
+    timeoutSeconds: 60
+    contextWindowTokens: 0
+    enabled: true

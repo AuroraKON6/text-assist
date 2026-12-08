@@ -1,0 +1,58 @@
+{
+  "system_core": {
+    "versions": {
+      "demo-v2.1": {
+        "type": "system_core",
+        "profile": "legacy",
+        "status": "active",
+        "checksum": "dc9ed1ff4539e59fe01148648f6da8fc8698f64ab8fd19427e8d09ed43bf9f1a",
+        "createdAt": 1785832085.803395,
+        "createdBy": "system",
+        "changeNote": ""
+      }
+    },
+    "active_version": "demo-v2.1"
+  },
+  "audit": {
+    "versions": {
+      "demo-v2.1": {
+        "type": "task_prompt",
+        "profile": "legacy",
+        "status": "active",
+        "checksum": "2840e79861efbd0b1b2457aff6663780eb0ff117919d2acc369a1f75df3bcb37",
+        "createdAt": 1785832085.8209083,
+        "createdBy": "system",
+        "changeNote": ""
+      }
+    },
+    "active_version": "demo-v2.1"
+  },
+  "polish": {
+    "versions": {
+      "demo-v2.1": {
+        "type": "task_prompt",
+        "profile": "legacy",
+        "status": "active",
+        "checksum": "71bceb40b0de56bfb6364e1164d028b4fa88d22f7153401fdb9d69770819697a",
+        "createdAt": 1785832085.8342106,
+        "createdBy": "system",
+        "changeNote": ""
+      }
+    },
+    "active_version": "demo-v2.1"
+  },
+  "style_adapt": {
+    "versions": {
+      "demo-v2.1": {
+        "type": "task_prompt",
+        "profile": "legacy",
+        "status": "active",
+        "checksum": "60f35980a5163e6ff2c81090ac58e355cb7a8da47e716184d8ba8393eb5f87fa",
+        "createdAt": 1785832085.8477397,
+        "createdBy": "system",
+        "changeNote": ""
+      }
+    },
+    "active_version": "demo-v2.1"
+  }
+}

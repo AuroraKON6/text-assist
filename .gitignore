@@ -1,0 +1,25 @@
+# Python
+backend/.venv/
+backend/.pytest_cache/
+**/__pycache__/
+*.pyc
+
+# 环境变量与密钥（绝不提交）
+.env
+backend/.env
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+
+# 评测输出
+eval_results/
+
+# 模型路由为运行时状态，不提交（注册表/机构规范为模板，可提交）
+backend/runtime/model_routes.json
+backend/runtime/modelctl_audit.log
+
+# 日志与临时文件
+*.log
+smoke_*
+preview.log

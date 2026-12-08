@@ -1,0 +1,123 @@
+{
+  "provider": "mock",
+  "tasks": {
+    "longform-audit": {
+      "modelCalls": 3,
+      "chunks": 3,
+      "completedChunks": 3,
+      "issueCount": 3,
+      "locateRate": 1.0,
+      "contradictionHit": true,
+      "promptSnapshot": {
+        "profile": "tv_enterprise_v1",
+        "version": "longform-v1",
+        "checksum": "longform-v1"
+      },
+      "styleCapsuleVersion": "v1",
+      "chunkRanges": [
+        {
+          "sequence": 1,
+          "start": 0,
+          "end": 293,
+          "tokens": 369
+        },
+        {
+          "sequence": 2,
+          "start": 293,
+          "end": 545,
+          "tokens": 319
+        },
+        {
+          "sequence": 3,
+          "start": 545,
+          "end": 718,
+          "tokens": 212
+        }
+      ]
+    },
+    "longform-polish-light": {
+      "modelCalls": 6,
+      "chunks": 3,
+      "missingChunks": [],
+      "factsKept": 44,
+      "factsTotal": 44,
+      "factsLost": [],
+      "entitiesKept": 15,
+      "entitiesTotal": 15,
+      "entitiesLost": [],
+      "quotesKept": 4,
+      "quotesTotal": 4,
+      "quotesLost": [],
+      "styleDrift": 10.9,
+      "promptSnapshot": {
+        "profile": "tv_enterprise_v1",
+        "version": "longform-v1",
+        "checksum": "longform-v1"
+      },
+      "styleCapsuleVersion": "v1",
+      "chunkRanges": [
+        {
+          "sequence": 1,
+          "start": 0,
+          "end": 293,
+          "tokens": 369
+        },
+        {
+          "sequence": 2,
+          "start": 293,
+          "end": 545,
+          "tokens": 319
+        },
+        {
+          "sequence": 3,
+          "start": 545,
+          "end": 718,
+          "tokens": 212
+        }
+      ]
+    },
+    "longform-adapt": {
+      "modelCalls": 9,
+      "platform": "tv_news",
+      "chunks": 3,
+      "missingChunks": [],
+      "factsKept": 44,
+      "factsTotal": 44,
+      "factsLost": [],
+      "styleDrift": 10.9,
+      "targetStyleProfile": {
+        "platform": "tv_news",
+        "formality": "formal",
+        "sentenceLength": 25.6,
+        "paragraphRhythm": "steady",
+        "titleStyle": "concise",
+        "suitableForVoice": true,
+        "addressForm": "third-person",
+        "forbiddenExpressions": [
+          "震惊",
+          "必看",
+          "第一",
+          "百分百"
+        ],
+        "factPreservation": "strict"
+      },
+      "promptSnapshot": {
+        "profile": "tv_enterprise_v1",
+        "version": "longform-v1",
+        "checksum": "longform-v1"
+      },
+      "styleCapsuleVersion": "v1"
+    }
+  },
+  "totals": {
+    "successfulModelCalls": 9,
+    "totalHttpRequests": 9,
+    "retries": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0,
+    "avgLatencyMs": 0.1,
+    "p95LatencyMs": 0.2,
+    "estimatedDocTokens": 899
+  }
+}

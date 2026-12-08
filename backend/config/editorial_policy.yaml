@@ -1,0 +1,23 @@
+# Organization editorial policy. No API keys here.
+organization:
+  name: ""
+  channel: ""
+  region: ""
+  default_scene: tv_news
+
+terminology:
+  preferred: {}
+  forbidden: []
+  organization_names: {}
+  person_titles: {}
+
+broadcast:
+  target_sentence_chars: null
+  subtitle_max_chars_per_line: null
+  subtitle_max_lines: null
+
+review:
+  privacy_requires_manual_review: true
+  copyright_requires_manual_review: true
+  public_safety_requires_manual_review: true
+  direct_quote_protected: true
